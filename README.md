@@ -1,16 +1,94 @@
-# React + Vite
+# 🤖 AI Resume Analyzer & Job Matching System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+## 📌 Project Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+AI Resume Analyzer & Job Matching System is an AI-powered web application that analyzes resumes and compares them with job descriptions.
 
-## React Compiler
+The system uses Natural Language Processing (NLP) techniques to:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Extract text from resumes
+- Calculate resume-job compatibility score
+- Identify existing and missing skills
+- Provide improvement suggestions
+- Store previous resume analyses
+- Display analytics dashboard
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+# 🚀 Features
+
+
+## 🔐 Authentication
+
+- User Registration
+- Secure Login
+- JWT based authentication
+- Protected API routes
+- Logout functionality
+
+
+## 📄 Resume Analysis
+
+- Upload resume PDF
+- Extract resume content automatically
+- Compare resume with job description
+- Generate AI match percentage
+- Detect skill gaps
+- Provide learning suggestions
+
+
+## 📊 Dashboard
+
+- Resume analysis history
+- Average matching score
+- Best resume score
+- Analytics visualization using charts
+
+
+---
+
+# 🧠 AI / ML Capabilities
+
+The project uses NLP techniques for:
+
+- Text similarity calculation
+- Semantic matching
+- Skill extraction
+- Resume-job compatibility analysis
+
+
+---
+
+# 🛠 Tech Stack
+
+
+## Frontend
+
+- React.js
+- Vite
+- React Router
+- Axios
+- CSS
+
+
+## Backend
+
+- FastAPI
+- Python
+- MongoDB
+- JWT Authentication
+
+
+## Machine Learning
+
+- NLP
+- Sentence Transformers
+- Similarity Models
+
+
+---
+
+# 🏗 System Architecture
+
