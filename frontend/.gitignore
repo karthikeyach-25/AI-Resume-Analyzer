@@ -1,0 +1,41 @@
+# Python Virtual Environment
+
+venv/
+backend/venv/
+
+
+# Python Cache Files
+
+__pycache__/
+*.pyc
+
+
+# Environment Variables
+
+.env
+
+
+# Uploaded Resume Files
+
+backend/uploads/
+
+
+# Node Modules
+
+frontend/node_modules/
+
+
+# Build Files
+
+frontend/dist/
+
+
+# VS Code Settings
+
+.vscode/
+
+
+# Operating System Files
+
+.DS_Store
+Thumbs.db
